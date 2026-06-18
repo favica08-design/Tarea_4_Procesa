@@ -1,0 +1,122 @@
+﻿id,fecha,hora,año,mes,magnitud,profundidad_km,localizacion,origen,reportado_en,provincia,latitud,longitud,fuente
+1,2025-12-20,06:43:45,2025,12,4.6,21.0,"30 km al oeste de Carate, península de Osa.",Tectónico por deformación interna de la placa del Coco,"Puerto Jiménez, Pérez Zeledón y Jacó.",Fuera de Costa Rica / mar,8.4258,-83.7517,OVSICORI
+2,2025-12-18,14:55:59,2025,12,2.0,0.5,10 km al norte de San Isidro de Pérez Zeledón.,Tectónico en falla local,La Ese y Quebradas de Pérez Zeledón.,San José,9.4646,-83.6848,OVSICORI
+3,2025-12-17,17:07:41,2025,12,5.7,15.0,170 Km al Sur de Punta Burica,Tectónico a lo largo de la Zona de Fracturas de Panamá (límite entre las placas del Coco y de Nazca),Zona Sur y Valle Central,Fuera de Costa Rica / mar,6.5,-82.63,OVSICORI
+4,2025-11-24,20:48:55,2025,11,4.5,15.0,60 km al suroeste de Uvita de Osa,Intraplaca Coco,"Pérez Zeledón, Dominical, Quepos",Fuera de Costa Rica / mar,8.7311,-84.2296,OVSICORI
+5,2025-11-22,12:41:17,2025,11,5.6,2.0,59 km Sur Oeste de Uvita. Costa Pacífica de Costa Rica.,Subducción,"Zona Sur, Pacífico Central y Valle Central",Fuera de Costa Rica / mar,8.7571,-84.1343,OVSICORI
+6,2025-11-21,13:47:00,2025,11,4.7,25.0,55 km Sur Oeste de Uvita. Pacífico Central,Intraplaca Coco,Moderado en el Pacífico Central y sur y leve en Valle Central,Fuera de Costa Rica / mar,8.9554,-84.2314,OVSICORI
+7,2025-11-20,17:48:17,2025,11,4.8,12.0,70 km al suroeste de Uvita de Osa.,Tectónico por deformación interna de la placa del Coco.,"Uvita, Dominical y San Isidro de Pérez Zeledón",Fuera de Costa Rica / mar,8.7118,-84.2707,OVSICORI
+8,2025-11-19,16:13:55,2025,11,4.1,5.0,"55 km al oeste de Playa Flamingo, Guanacaste.",Tectónico por subducción,"Tamarindo, Huacas, Brasilito, Portegolpe, 27 de Abril, Playa Negra.",Fuera de Costa Rica / mar,10.4208,-86.2992,OVSICORI
+9,2025-11-19,21:49:12,2025,11,4.8,25.0,"4 km al noroeste de San Vito de Coto Brus, Puntarenas.",Tectónico en falla local.,"San Vito, Territorio Indígena Ngäbe-Buglé de Coto Brus, Laurel, Golfito, Limón, Turrialba, Juan Viñas, Ciudad Neily, Puerto Jiménez, San Isisdro de Pérez Zeledón.",Puntarenas,8.859,-82.9856,OVSICORI
+10,2025-11-18,16:36:32,2025,11,5.6,20.0,50km al Suroeste de Uvita de Osa,Intra placa del Coco,"Escazu, Limon, Paraiso, Tibas, Heredia, Puerto Jimenez, Alajuelita, San Pedro de Montes de Oca, Perez Zeledon, Coronado, Desamparados, Naranjo, Jaco, Santo Domigo de Heredia, Hatillo, Guapiles,, Moravia, Alajuela, San Isidro del General, Tabazco de Acosta, Pavas",Fuera de Costa Rica / mar,8.8076,-84.1359,OVSICORI
+11,2025-11-17,12:30:18,2025,11,5.0,5.0,"63 km al suroeste de parque Marino Ballena, Uvita",Intra placa Coco,"Palmar Norte, Quepos, Pérez Zeledón, Coto Brus, Puerto Jiménez, Valle Central",Fuera de Costa Rica / mar,8.7636,-84.2031,OVSICORI
+12,2025-11-16,05:51:56,2025,11,4.8,55.0,1 km Este de Pilón de OSA,Deformación Interna de la Placa de Coco,"Pérez Zeledón, San Vito, Sabalito, Coto Brus y Leve en Valle Central.",Puntarenas,8.9043,-83.164,OVSICORI
+13,2025-11-15,06:20:15,2025,11,4.5,16.0,20 km Oeste de Jacó,Subducción,"Jacó, Puntarenas, Hermosa",Fuera de Costa Rica / mar,9.5794,-84.8031,OVSICORI
+14,2025-11-03,09:36:37,2025,11,4.2,8.0,14 km al noreste de Tilarán,Tectónico en falla local,"Tilarán, Cañas y Bagaces.",Guanacaste,10.5889,-84.9414,OVSICORI
+15,2025-11-01,23:03:58,2025,11,3.3,1.0,2 km al sureste de San José de la Montaña de San Carlos.,Tectónico en falla local.,"San José de la Montaña de San Carlos, Zarcero, Ciudad Quesada, Naranjo, Aguas Zarcas, Venecia, Nueva Cinchona, Atenas y San Ramón.",Alajuela,10.2428,-84.3612,OVSICORI
+16,2025-10-31,01:10:34,2025,10,3.3,28.0,33 km al suroeste de Dominical.,Tectónico por deformación interna de la placa del Coco.,"Uruca, Hatillo y San Antonio del Tejar, Alajuela",Fuera de Costa Rica / mar,9.0737,-84.1085,OVSICORI
+17,2025-10-28,14:32:31,2025,10,3.7,17.0,14 km al suroeste de Quepos,Subducción,Quepos,Fuera de Costa Rica / mar,9.3083,-84.1918,OVSICORI
+18,2025-10-27,15:00:28,2025,10,3.2,5.0,3 k m Sur Este de San José de la Montaña de San Carlos.,Tectónico por Fallamiento Local,"Tapezco, La Legua, Zarcero, San Ramón de Alajuela, Naranjo, Palmares de Alajuela y Venecia de San Carlos",Alajuela,10.239,-84.3548,OVSICORI
+19,2025-10-25,17:45:13,2025,10,4.7,30.0,6 km al suroeste de San Vito,Tectónico por deformación interna de la porción subducida de la placa del Coco,"Fuerte en San Vito, Pittier, Agua Buena, Ciudad Neily, leve en Pérez Zeledón y Valle Central",Puntarenas,8.7714,-82.9921,OVSICORI
+20,2025-10-23,13:45:23,2025,10,4.2,40.0,17 km Oeste de Bahía Ballena,Deformación interna de la placa del Coco.,"Bahía Ballena, Valle Central",Fuera de Costa Rica / mar,9.1486,-83.9152,OVSICORI
+21,2025-10-22,21:31:55,2025,10,3.3,18.0,40 km Oeste de Bahia Ballena.,Subducción de la placa del Coco bajo la placa de Panamá.,Valle Central y Pacífico Central y sur,Fuera de Costa Rica / mar,9.0726,-84.106,OVSICORI
+22,2025-10-22,21:43:01,2025,10,5.0,57.0,3 km Nor Oeste Bahia Ballena,Deformación interna de la placa del Coco.,Todo el país,Puntarenas,9.1781,-83.76,OVSICORI
+23,2025-10-21,21:57:04,2025,10,6.1,17.0,19 km Sur Oeste de Manuel Antonio. Pacífico Central,Subducción,todo el país,Fuera de Costa Rica / mar,9.2554,-84.2768,OVSICORI
+24,2025-10-06,09:21:49,2025,10,3.7,15.0,2 km Nor Oeste de Mata de Plátano de Turrubares,Tectónico por Fallamiento Local,"Turrubares, Herradura y Orotina",San José,9.6162,-84.538,OVSICORI
+25,2025-10-06,16:28:34,2025,10,3.4,13.0,4 km al Noroeste de Mata de Plátano de Turrubares,Fallamiento Local,Bijagual de Turrubares,San José,9.6351,-84.529,OVSICORI
+26,2025-10-04,15:08:45,2025,10,4.7,7.0,8 km al noroeste de Nuevo Arenal,Tectónico en falla local,Toda la zona norte desde Liberia hasta Upala y Fortuna de Alajuela,Alajuela,10.6022,-84.9478,OVSICORI
+27,2025-10-04,22:50:44,2025,10,3.3,5.0,5 km al Noreste de Tierras Morenas,Fallamiento Local,"Cote, Tilarán, Nuevo Arenal",Guanacaste,10.5911,-84.984,OVSICORI
+28,2025-10-02,03:15:47,2025,10,2.5,8.0,2.5 km al sur de Frailes de Desamparados.,Tectónico en falla local,Aserrí,San José,9.7288,-84.0576,OVSICORI
+29,2025-09-30,04:04:43,2025,9,2.2,9.5,4 km al noroeste de Acosta,Tectónico en falla local,"Brasil de Mora, Piedades de Santa Ana, Ciudad Colón",San José,9.8331,-84.1757,OVSICORI
+30,2025-09-28,23:32:58,2025,9,4.6,12.0,32 km al suroeste de Dominical,Tectónico por subducción,"Pacífico Central, Pérez Zeledón, Valle Central",Fuera de Costa Rica / mar,8.9904,-83.9929,OVSICORI
+31,2025-09-28,23:42:34,2025,9,4.8,12.0,30 km al suroeste de Dominical,Tectónico por subducción,"Pacífico Central, Pérez Zeledón, Valle Central",Fuera de Costa Rica / mar,8.9992,-83.9723,OVSICORI
+32,2025-09-26,21:01:20,2025,9,1.9,1.0,2 km al suroeste de Desamparados.,Tectónico en falla local.,"Desamparados, San Francisco de Dos Ríos, Alajuelita, Curridabat, San Sebastian, San Pedro, Zapote.",San José,9.8923,-84.0781,OVSICORI
+33,2025-09-15,00:11:12,2025,9,3.1,6.0,8 km al suroeste de Orosi de Cartago,Fallamiento local,"Cartago, El Guarco, Paraiso, Desamparados, Alajuelita, Escazú",Cartago,9.7219,-83.8733,OVSICORI
+34,2025-09-15,04:22:12,2025,9,2.8,6.0,8 km al suroeste de Orosi de Cartago,Fallamiento local,"El Guarco, Orosi",Cartago,9.7202,-83.8818,OVSICORI
+35,2025-08-31,18:34:01,2025,8,3.8,33.0,16 km al suroeste de Manuel Antonio,Subducción,"Aserrí, Quepos y Manuel Antonio",Fuera de Costa Rica / mar,9.2723,-84.2445,OVSICORI
+36,2025-08-30,08:30:00,2025,8,3.3,6.0,2 km Sur Este de Planta Eléctrica Avance. Cartago,Fallamiento Local,"Goicoechea, Coronado, Llano Grandre, Tres Ríos",Cartago,9.945,-83.9405,OVSICORI
+37,2025-08-26,03:58:27,2025,8,3.7,25.0,19 km al suroeste de Nosara,Subducción,Nosara,Fuera de Costa Rica / mar,9.9196,-85.814,OVSICORI
+38,2025-08-23,00:31:19,2025,8,2.1,5.0,Inmediaciones de Paseo de Los Estudiantes. (Barrio Chino),Tectónico por Fallamiento Local,"San Pedro, Zapote, Tibás",San José,9.9299,-84.0726,OVSICORI
+39,2025-08-23,09:26:39,2025,8,1.8,4.0,Inmediaciones de la Iglesia de la Soledad. San José,Tectónico por Fallamiento Local,"Zapote, San José, San Pedro, Guadalupe",San José,9.9313,-84.0757,OVSICORI
+40,2025-08-22,00:45:36,2025,8,4.1,4.0,Cercanías de Barrio Tournón. San José,Tectónico por Fallamiento Local,Fuerte en todo el Valle Central,San José,9.9419,-84.0737,OVSICORI
+41,2025-08-22,16:55:06,2025,8,3.1,4.0,Cercanías de Barrio La California. San José.,Tectónico por Fallamiento Local,"San José, Guadalupe, San Pedro, Heredia",San José,9.9329,-84.0681,OVSICORI
+42,2025-08-21,23:01:51,2025,8,3.7,13.0,1 km Norte de Pradera de Turrialba. Cartago,Tectónico por Fallamiento Local,"Paraíso, Cartago, Turrialba",Cartago,9.9831,-83.6812,OVSICORI
+43,2025-08-10,04:11:19,2025,8,2.6,5.0,San José de la Montaña de Ciudad Quesada,Fallamiento local,Ciudad Quesada,Alajuela,10.2383,-84.345,OVSICORI
+44,2025-08-07,05:12:16,2025,8,2.4,1.0,San José de la Montaña de Ciudad Quesada,Fallamiento local,"San José de la Montaña (CQ), San Vicente (CQ), Bajos del Toro",Alajuela,10.2425,-84.3467,OVSICORI
+45,2025-08-07,06:31:13,2025,8,2.5,3.0,San José de la Montaña de Ciudad Quesada,Fallamiento local,"San José de la Montaña (CQ), San Vicente (CQ), Bajos del Toro",Alajuela,10.2448,-84.3403,OVSICORI
+46,2025-08-07,06:31:29,2025,8,3.1,3.0,San José de la Montaña de Ciudad Quesada,Fallamiento local,"San José de la Montaña (CQ), San Vicente (CQ), Bajos del Toro",Alajuela,10.2418,-84.3433,OVSICORI
+47,2025-08-07,08:11:29,2025,8,2.3,4.0,San José de la Montaña de Ciudad Quesada,Fallamiento local,"San José de la Montaña (CQ), San Vicente (CQ), Bajos del Toro",Alajuela,10.2461,-84.3453,OVSICORI
+48,2025-08-07,09:05:07,2025,8,1.9,2.0,San José de la Montaña de Ciudad Quesada,Fallamiento local,"San José de la Montaña CQ), San Vicente (CQ), Bajos del Toro",Alajuela,10.2371,-84.3395,OVSICORI
+49,2025-08-07,10:08:24,2025,8,2.1,3.0,San José de la Montaña de Ciudad Quesada,Fallamiento local,"San José de la Montaña CQ), San Vicente (CQ), Bajos del Toro",Alajuela,10.2414,-84.3407,OVSICORI
+50,2025-08-07,12:34:00,2025,8,2.0,2.0,San José de la Montaña de Ciudad Quesada,Fallamiento local,Aguas Zarcas,Alajuela,10.2226,-84.3467,OVSICORI
+51,2025-08-07,12:52:00,2025,8,2.7,6.0,5 km al sureste de Bijagua de Upala,Fallamiento local,Bijagua de Upala,Alajuela,10.7009,-85.0174,OVSICORI
+52,2025-08-01,13:33:11,2025,8,5.1,109.0,6 km este de Ciudad Quesada,Tectónico por deformación interna de la Placa de Coco,Leve en casi todo el país,Alajuela,10.3154,-84.3761,OVSICORI
+53,2025-07-31,12:47:04,2025,7,3.8,23.0,12 km Sur de Isla Tortuga. Puntarenas,Subducción,Cóbano y Paquera,Fuera de Costa Rica / mar,9.6563,-84.8835,OVSICORI
+54,2025-07-26,11:39:43,2025,7,3.7,3.0,1 km oeste de Las Hornillas de Bagaces,Fallamiento Local,"Cañas, Bijagua, Aguas Claras, Fortuna de Bagaces",Guanacaste,10.7139,-85.1841,OVSICORI
+55,2025-07-18,04:34:45,2025,7,4.5,21.0,10 km Oeste de San Carlos de Tarrazú,Fallamiento Local,Valle Central y Pacífico Central,Puntarenas,9.6082,-84.1821,OVSICORI
+56,2025-07-14,18:45:13,2025,7,1.9,4.0,2.5 km al norte de La Fortuna de Bagaces.,Tectónico en falla local,Bagaces,Guanacaste,10.7033,-85.2057,OVSICORI
+57,2025-07-13,20:16:01,2025,7,2.4,6.0,3 km al noreste de la Fortuna de Bagaces,Fallamiento Local,La Fortuna de Bagaces,Guanacaste,10.6965,-85.1856,OVSICORI
+58,2025-07-11,02:49:36,2025,7,2.4,5.0,2 km al NW de Tablón (Cartago),Tectónico en falla local,"Patarrá, San Francisco de Dos Ríos, Deasmparados",Cartago,9.8399,-84.022,OVSICORI
+59,2025-07-10,12:34:43,2025,7,2.8,6.0,4 km al sureste de Higuito de Desamparados,Fallamiento Local,"Aserrí, San Juan de Dios, Uruca, San José",San José,9.8435,-84.0195,OVSICORI
+60,2025-07-06,13:59:58,2025,7,5.2,40.0,10 km al norte de Parrita,Tectónico por subducción,"Parrita, Quepos, Jacó, Puntarenas, Valle Central, Turrialba",Puntarenas,9.6138,-84.3148,OVSICORI
+61,2025-07-06,15:51:03,2025,7,4.5,34.0,10 km al norte de Parrita,Tectónico por subducción,Pacífico Central y Valle Central,Puntarenas,9.6151,-84.3148,OVSICORI
+62,2025-07-03,04:23:23,2025,7,1.9,6.0,8 km al NE de Las Juntas de Abangares.,Tectónico en falla local,"Las Juntas, Monteverde, Cañitas, Líbano, Marsella y Cebadilla de Cañas.",Guanacaste,10.3342,-84.905,OVSICORI
+63,2025-07-03,04:31:43,2025,7,3.1,5.0,9 km al NE de Las Juntas de Abangares.,Tectónico en falla local,"Las Juntas, Monteverde, Cañitas, Líbano, Marsella y Cebadilla de Cañas.",Guanacaste,10.3422,-84.9001,OVSICORI
+64,2025-07-02,15:19:06,2025,7,2.1,5.0,11 km al noreste de Las Juntas de Abangares,Tectónico en falla local,Las Juntas de Abangares y en Monteverde,Guanacaste,10.3429,-84.8822,OVSICORI
+65,2025-06-28,05:39:27,2025,6,3.3,17.0,5 Km Oeste de Concepción de Tarrazú,Tectónico por Fallamiento Local,"Reportado leve en el Valle Central. San Pedro, Sabana, Montes de Oca",San José,9.574,-84.1041,OVSICORI
+66,2025-06-24,10:56:41,2025,6,3.0,15.0,7 km sur Oeste Colonia Cubujuquí.,Tectónico por Fallamiento Local,Leve en Moravia,Heredia,10.2063,-83.9915,OVSICORI
+67,2025-06-24,14:50:47,2025,6,2.0,2.0,9 km Sur de Ciudad Quesada,Tectónico por Fallamiento Local,San José de la Montaña de San Carlos.,Alajuela,10.2415,-84.3988,OVSICORI
+68,2025-06-24,14:59:21,2025,6,1.9,3.0,9 km Sur de Ciudad Quesada,Tectónico por Fallamiento Local,San José de la Montaña de San Carlos.,Alajuela,10.2555,-84.4129,OVSICORI
+69,2025-06-14,12:23:30,2025,6,2.2,0.1,"4.5 km al oeste de Poasito, Alajuela",Tectónico en falla local.,Poasito,Alajuela,10.1625,-84.2336,OVSICORI
+70,2025-06-07,20:57:00,2025,6,3.6,50.0,16 km al suroeste de Santa María de Dota,Deformación interna de la placa del Coco en su porción ya subducida.,"Tobosi, Cartago, Paraiso, Desamparados, Tarbaca, San Predro, Ciudad Colón y Quepos.",Puntarenas,9.557,-84.0805,OVSICORI
+71,2025-06-06,22:06:31,2025,6,5.4,13.0,14 km al noroeste de Puerto Jiménez,Tectónico por subducción,"Zona Sur, Guápiles, Pac´fico Central y Valle Central",Fuera de Costa Rica / mar,8.6474,-83.3684,OVSICORI
+72,2025-05-20,12:37:18,2025,5,2.0,3.5,4 km al suroeste de San Antonio de Escazú,Tectónico en falla local,"Escazú, Salitral y Río Oro.",San José,9.8791,-84.1677,OVSICORI
+73,2025-05-19,17:27:22,2025,5,2.8,7.0,8 km al suroeste de Orosi,Tectónico en falla local,"El Empalme, Higuito del Guarco y Taras de Cartago.",Cartago,9.7175,-83.8854,OVSICORI
+74,2025-05-14,11:55:09,2025,5,2.0,5.0,Barrio La Colina. Curridabat,Tectónico por Fallamiento Local,"San José, Curridabat, SAn Pedro",San José,9.9034,-84.044,OVSICORI
+75,2025-05-13,20:37:03,2025,5,4.0,13.0,Playa Hermosa Puntarenas,Fallamiento Local,"Playa Hermosa,Jaco, Herradura, Esparza, Parrita, Esterillos, Valle Central",Puntarenas,9.542,-84.5535,OVSICORI
+76,2025-05-12,22:38:05,2025,5,4.4,20.0,20 km al suroeste de Shiroles de Talamanca,Tectónico en falla local,"Baja Talamanca, Caribe sur y zona sur",Limón,9.5366,-83.1367,OVSICORI
+77,2025-05-05,01:11:02,2025,5,2.2,0.2,Fortuna de Bagaces,Tectónico en falla local,Fortuna y Mogote de Bagaces,Guanacaste,10.6698,-85.2014,OVSICORI
+78,2025-04-28,06:38:09,2025,4,3.3,22.0,13 km al noroeste de San Isidro de Pérez Zeledón,Tectónico en falla local,"San Isidro, Sinaí y Cocorí",San José,9.4836,-83.7445,OVSICORI
+79,2025-04-19,17:04:16,2025,4,4.2,28.0,60 km al noroeste de playa Tamarindo,Subducción,"Playas del Coco, Playa Grande, Carrillo, Tamarindo, Playa Potrero",Fuera de Costa Rica / mar,10.4724,-86.3821,OVSICORI
+80,2025-04-13,15:30:00,2025,4,5.3,20.0,55 km al oeste de Playa Flamingo.,Tectónico por subducción,Península de Nicoya y oeste del Valle Central.,Fuera de Costa Rica / mar,10.4229,-86.2797,OVSICORI
+81,2025-04-13,13:50:32,2025,4,3.6,8.0,5 km al norte de Turrialba,Fallamiento Local,"Turrialba, Santa Cruz, Verbena Norte, Siquirres, Juan Vi;as, La Suiza",Cartago,9.9538,-83.6783,OVSICORI
+82,2025-04-12,02:18:23,2025,4,3.7,13.0,6 km al sureste de Ciudad Neily.,Tectónico en falla local,Paso Canoas,Puntarenas,8.5967,-82.9124,OVSICORI
+83,2025-04-08,07:02:12,2025,4,4.4,34.0,50 km al oeste de Tamarindo,Tectónico por subducción,"Matapalo, Tamarindo, Cartagena, Playas del Coco, Sardinal y Santa Barbara de Guanacaste.",Fuera de Costa Rica / mar,10.3588,-86.2865,OVSICORI
+84,2025-04-05,00:09:02,2025,4,2.0,4.5,La Lima de Cartago,Tectónico en falla local,Cartago,Cartago,9.8663,-83.9387,OVSICORI
+85,2025-04-02,22:52:54,2025,4,2.2,5.0,La Suiza de Turrialba,Fallamiento Local,"La Suiza, Tuis, Tres Equis de Turrialba",Cartago,9.8588,-83.6215,OVSICORI
+86,2025-04-02,10:04:46,2025,4,3.5,14.0,10 km al noroeste de Paso Canoas,Fallamiento Local,"Canoas, La Mariposa de Corredores",Puntarenas,8.5898,-82.918,OVSICORI
+87,2025-03-30,23:47:05,2025,3,1.7,7.0,3 km al sur de Tobosi de El Guarco.,Tectónico en falla local.,San Isidro de El Guarco.,Cartago,9.809,-83.9822,OVSICORI
+88,2025-03-29,05:51:13,2025,3,4.5,8.0,10 km al noroeste de Paso Canoas,Fallamiento Local,"Paso Canoas, Laurel, Rio Claro, Coto 49, Abrojo, Perez Zeledon, Chiriqui",Puntarenas,8.5627,-82.9242,OVSICORI
+89,2025-03-28,04:22:10,2025,3,3.8,11.0,12 km Nor Oeste de Paso Canoas,Fallamiento Local,Paso Canoas,Puntarenas,8.5871,-82.9212,OVSICORI
+90,2025-03-28,06:09:33,2025,3,3.7,4.0,2 km Nor Este de La Lucha. Zona de Los Santos,Fallamiento Local,Fuerte en el Valle Central,San José,9.7537,-83.9886,OVSICORI
+91,2025-03-28,06:44:08,2025,3,4.3,10.0,10 Km Nor Oeste de Paso Canoas,Fallamiento Local,Paso Canoas. Laurel,Puntarenas,8.5832,-82.9245,OVSICORI
+92,2025-03-27,16:23:00,2025,3,3.9,20.0,7 km Nor Oeste de Paso Canoas,Fallamiento Local,"Ciudad Neilly, Paso Canoas",Puntarenas,8.5545,-82.896,OVSICORI
+93,2025-03-23,09:43:00,2025,3,3.5,19.0,6 km al suroeste de San Isidro de El General,Fallamiento Local,Perez Zeledon,San José,9.3203,-83.727,OVSICORI
+94,2025-03-21,08:50:56,2025,3,6.1,33.0,100 km sur de Puerto Armuelles,Zona de Fractura de Panamá,"Leve en Valle Central, fuerte en Zona Sur de Costa Rica",Fuera de Costa Rica / mar,7.3271,-82.7294,OVSICORI
+95,2025-03-20,03:38:00,2025,3,3.1,11.0,9 km al noroeste de Paso Canoas,Fallamiento Local,Paso Canoas,Puntarenas,8.5796,-82.9183,OVSICORI
+96,2025-03-20,03:39:00,2025,3,3.5,13.0,9 km al noroeste de Paso Canoas,Fallamiento Local,Paso Canoas,Puntarenas,8.5733,-82.9224,OVSICORI
+97,2025-03-18,17:00:00,2025,3,2.0,6.0,San Jose centro,Fallamiento Local,"Hatillo, Calle Banco",San José,9.9287,-84.0809,OVSICORI
+98,2025-03-17,21:44:00,2025,3,3.8,24.0,20 km al noroeste de Golfito,Subduccion,"Golfito, Rio Claro, Piedras Blancas, Puerto Jimenez, Ciudad Neily, San Vito",Fuera de Costa Rica / mar,8.6973,-83.3364,OVSICORI
+99,2025-03-17,21:54:00,2025,3,3.2,19.0,20 km al noroeste de Golfito,Subduccion,Golfito,Puntarenas,8.6974,-83.3215,OVSICORI
+100,2025-03-12,06:40:00,2025,3,2.7,7.0,3 km Nor Este de La Fortuna de Bagaces,Tectónico por Fallamiento Local,La Fortuna y Guayabo de Bagaces.,Guanacaste,10.6947,-85.1898,OVSICORI
+101,2025-03-04,01:29:51,2025,3,4.6,19.0,30 km al noroeste de Golfito y 5 km al noreste de Rincón de Osa,Tectónico por subducción,"Zona Sur, Pérez Zeledón, Limón y parte sureste del Valle Central",Puntarenas,8.7278,-83.4417,OVSICORI
+102,2025-03-01,11:44:13,2025,3,2.8,0.0,"4 km hacia el Sur del Tejar del Guarco, Cartago",Fallamiento local,"El Guarco, El Tejar, Cartago.",Cartago,9.8045,-83.9493,OVSICORI
+103,2025-03-01,11:48:58,2025,3,1.5,0.0,"4 km hacia el Sur del Tejar del Guarco, Cartago",Fallamiento local,"El Guarco, El Tejar, Cartago.",Cartago,9.7999,-83.9519,OVSICORI
+104,2025-02-23,06:18:26,2025,2,4.6,35.0,34 km al oeste de Playa Tamarindo,Subducción,"Sardinal, Porte Golpe, Nicoya, Belén, Brasilito, Huacas",Fuera de Costa Rica / mar,10.3115,-86.158,OVSICORI
+105,2025-02-21,16:36:34,2025,2,4.3,35.0,42 km al oeste de Playa Tamarindo,subduccion,"Santa Cruz, Cañas",Fuera de Costa Rica / mar,10.2964,-86.2475,OVSICORI
+106,2025-02-18,14:40:39,2025,2,4.3,24.0,17 km Sur Oeste de Tamarindo. Guanacaste,Subducción,"Santa Cruz, Cartagena, Belen, Nicoya, Huacas Nosara, Tamarindo, Brasilito, Villareal",Guanacaste,10.1814,-85.7425,OVSICORI
+107,2025-02-09,17:56:10,2025,2,4.0,46.0,60 km Norte de Peñas Blancas. Ubicado en Nicaragua,Intraplaca Coco,"Leve en Peñas Blancas, y Ciudad Quesada",Fuera de Costa Rica / mar,11.73,-85.7758,OVSICORI
+108,2025-02-08,02:06:01,2025,2,2.0,8.0,1.5 km Sur Oeste de Lourdes de Aserrí,Fallamiento Local,"Aserrí, Alajuelita, Escazú",San José,9.8458,-84.1126,OVSICORI
+109,2025-02-05,16:35:52,2025,2,4.1,40.0,9 km Sur Oeste de Playa Dominical.,Intraplaca Coco,Valle Central y Pacífico Central,Fuera de Costa Rica / mar,9.1975,-83.9314,OVSICORI
+110,2025-02-03,10:41:14,2025,2,2.7,2.0,5 km Sur Este de Capellades de Alvarado,Tectónico por Fallamiento Local,La Virtudes y Capellades,Cartago,9.9517,-83.8203,OVSICORI
+111,2025-01-27,16:02:02,2025,1,3.7,33.0,15 km al suroeste de division de Perez Zeledon,subduccion,"Los angeles de paramo, Paraiso, Cartago centro",San José,9.4477,-83.835,OVSICORI
+112,2025-01-25,21:57:51,2025,1,3.4,17.0,3 km al suroeste de Nosara,Tectónico por subducción,"Nosara, Sámara y Caimital de Nicoya",Guanacaste,9.9628,-85.6746,OVSICORI
+113,2025-01-23,08:04:54,2025,1,3.3,28.0,Portete de Limón,Tectónico,Ciudad de Limón.,Limón,10.0041,-83.0638,OVSICORI
+114,2025-01-20,08:06:43,2025,1,4.2,54.0,4 km Nor Este de Dominical,Deformación Interna de la Placa de Coco,Valle Central,San José,9.2606,-83.8271,OVSICORI
+115,2025-01-17,22:21:40,2025,1,3.9,39.0,3 km al oeste de Mansión de Nicoya,Tectónico por subducción.,"Mansión, Nicoya, Nandayure, Curime, Hojancha,Santa Cruz, Nosara y Cóbano.",Guanacaste,10.105,-85.4013,OVSICORI
+116,2025-01-15,02:11:17,2025,1,4.7,33.0,"5 km al sur de Puerto Armuelles, Panamá","Tectónico, dentro de la porción subducida de la placa de Nazca",Laurel,Fuera de Costa Rica / mar,8.2305,-82.8643,OVSICORI
+117,2025-01-11,04:32:23,2025,1,4.7,23.0,18 km Oeste de Paso Canoas,Zona de Fractura de Panamá,"San Vito, Laurel, La Cuesta, Paso Canoas",Puntarenas,8.4628,-82.999,OVSICORI
+118,2025-01-11,20:20:57,2025,1,4.3,27.0,6 km Oeste de Playa Bejuco. Pacífico Central,Subducción,"Leve en Valle Central. Jacó, Quepos, Bejuco",Fuera de Costa Rica / mar,9.4858,-84.4799,OVSICORI
+119,2025-01-09,08:13:27,2025,1,3.8,17.0,13 km Sur Oeste de Playa Corcovado. Península de Osa,Subducción,"Paso Canoas, Sirena, Corcovado",Fuera de Costa Rica / mar,8.4426,-83.7377,OVSICORI
+120,2025-01-05,11:18:48,2025,1,6.0,25.0,"21 km al suroeste de El Zapote, El Salvador.",Tectónico por subducción.,"Filadelfia, Nosara, Chomes, San Ramón, Naranjo y Grecia.",Fuera de Costa Rica / mar,13.1131,-88.9638,OVSICORI
+121,2025-01-02,07:29:43,2025,1,4.2,30.0,"25 km al sureste de Puerto Armuelles, Panamá.",Tectónico en la Zona de Fracturas de Panamá,"Caracol, Laurel y Paso Canoas",Fuera de Costa Rica / mar,8.0555,-82.7715,OVSICORI

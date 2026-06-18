@@ -1,0 +1,234 @@
+---
+title: "Sismos de Costa Rica 2025"
+author: "Fabiola Villalobos Castillo y Michael Solano"
+format:
+  dashboard:
+    lang: es
+    theme: cosmo
+    scrolling: true
+warning: false
+message: false
+---
+```{r}
+#| label: cargas-librerias
+#| echo: False
+
+library(tidyverse)
+library(DT)
+library(sf)
+library(plotly)
+library(leaflet)
+library(tmap)
+
+tmap_mode("view")
+```
+
+```{r}
+#| label: carga-datos
+#| message: false
+#| warning: false
+
+# Provincias de Costa Rica
+provincias <- st_read(
+  "provincias-simplificadas.gpkg",
+  quiet = TRUE
+)
+
+# Registros de sismos (datos reales OVSICORI, 2025)
+sismos <- read_csv("sismos_costa_rica-1.csv") |>
+  st_as_sf(coords = c("longitud", "latitud"), crs = 4326)
+```
+
+```{r}
+#| label: preparacion-analisis
+#| message: false
+#| warning: false
+
+# La columna "provincia" ya viene asignada en el CSV mediante unión espacial.
+# Se excluyen del análisis por provincia los sismos fuera del territorio
+# (epicentros marinos o en países vecinos que se sintieron en Costa Rica).
+
+sismos_cr <- sismos |>
+  filter(provincia != "Fuera de Costa Rica / mar")
+
+# Operación de análisis: magnitud promedio por provincia
+magnitud_por_provincia <-
+  sismos_cr |>
+  st_drop_geometry() |>
+  group_by(provincia) |>
+  summarize(
+    magnitud_promedio = round(mean(magnitud, na.rm = TRUE), 2)
+  )
+
+# Unir a capa de provincias
+provincias_union_magnitud <-
+  left_join(
+    x = provincias,
+    y = magnitud_por_provincia,
+    by = c("PROVINCIA" = "provincia")
+  ) |>
+  replace_na(list(magnitud_promedio = 0))
+
+# Indicadores para value boxes
+total_sismos      <- nrow(sismos_cr)
+magnitud_maxima   <- max(sismos_cr$magnitud, na.rm = TRUE)
+profundidad_media <- round(mean(sismos_cr$profundidad_km, na.rm = TRUE), 1)
+```
+
+## Row {height=15%}
+
+```{r}
+#| content: valuebox
+#| title: "Total de sismos registrados (2025)"
+
+list(icon = "activity", color = "danger", value = total_sismos)
+```
+
+```{r}
+#| content: valuebox
+#| title: "Magnitud máxima registrada"
+
+list(icon = "lightning", color = "warning", value = magnitud_maxima)
+```
+
+```{r}
+#| content: valuebox
+#| title: "Profundidad promedio (km)"
+
+list(icon = "arrows-collapse-vertical", color = "primary", value = profundidad_media)
+```
+
+## Row {height=85%}
+
+### Column {width=60% .tabset}
+
+```{r}
+#| title: "Registros de Sismos Totales y su Magnitud"
+
+# Paleta de color para coropletas
+paleta <- colorNumeric(
+  palette = "YlOrRd",
+  domain  = provincias_union_magnitud$magnitud_promedio
+)
+
+leaflet() |>
+  setView(lng = -84.2, lat = 9.6, zoom = 7) |>
+  addProviderTiles(providers$OpenStreetMap, group = "OpenStreetMap") |>
+  addProviderTiles(providers$CartoDB.Positron, group = "CartoDB Positron") |>
+  addPolygons(
+    data        = provincias_union_magnitud,
+    fillColor   = ~paleta(magnitud_promedio),
+    fillOpacity = 0.7,
+    weight      = 1,
+    color       = "black",
+    label       = ~paste0(PROVINCIA, ": ", magnitud_promedio),
+    group       = "Magnitud promedio por provincia"
+  ) |>
+  addMarkers(
+    data          = sismos_cr,
+    label         = ~magnitud,
+    clusterOptions = markerClusterOptions(),
+    group         = "Sismos"
+  ) |>
+  addLayersControl(
+    baseGroups    = c("OpenStreetMap", "CartoDB Positron"),
+    overlayGroups = c("Magnitud promedio por provincia", "Sismos")
+  ) |>
+  addLegend(
+    position = "bottomright",
+    pal      = paleta,
+    values   = provincias_union_magnitud$magnitud_promedio,
+    title    = "Magnitud promedio"
+  ) |>
+  addScaleBar(position = "bottomleft")
+```
+
+
+```{r}
+#| title: "Magnitud promedio por provincia"
+#| message: false
+#| warning: false
+
+g2 <- provincias_union_magnitud |>
+  st_drop_geometry() |>
+  ggplot(aes(
+    x    = magnitud_promedio,
+    y    = reorder(PROVINCIA, magnitud_promedio),
+    text = paste0("Provincia: ", PROVINCIA, "\nMagnitud prom.: ", magnitud_promedio)
+  )) +
+  geom_col(fill = "#D32F2F") +
+  labs(
+    title = "Magnitud promedio de sismos por provincia",
+    x     = "Magnitud promedio",
+    y     = "Provincia"
+  ) +
+  theme_minimal()
+
+ggplotly(g2)
+```
+
+```{r}
+#| title: "Distribución de Profundidad de Sismos"
+
+g1 <- sismos_cr |>
+  st_drop_geometry() |>
+  ggplot(aes(x = profundidad_km)) +
+  geom_histogram(
+    binwidth = 10,
+    fill = "#1565C0",
+    color = "white"
+  ) +
+  labs(
+    title = "Distribución de profundidad de sismos (2025)",
+    x     = "Profundidad (km)",
+    y     = "Cantidad de sismos"
+  ) +
+  theme_minimal()
+
+ggplotly(g1)
+```
+
+### Column {width=40%}
+
+```{r}
+#| title: "Registros de presencia de Sismos"
+
+
+sismos_cr |>
+  st_drop_geometry() |>
+  dplyr::select(magnitud,
+    localizacion, provincia, fecha, hora,
+  ) |>
+  datatable(
+    colnames = c(
+      "Magnitud", "Localización", "Provincia", "Fecha",
+      "Hora"
+    ),
+    rownames = FALSE,
+    options = list(
+      pageLength = 10,
+      language = list(url = '//cdn.datatables.net/plug-ins/1.10.11/i18n/Spanish.json')
+    ))
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
